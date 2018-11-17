@@ -1,11 +1,11 @@
 * Los estudiantes que cuentan con vehículo para trasladarse desean indicar si tienen espacios disponibles.
-   *
+  * -
 * Los alumnos que requieren transporte quieren registrar su requerimiento.
-  *
+  * -
 * La aplicación quiere determinar cuales estudiantes estarán en la ruta para que el estudiante-conductor los pueda recoger.
-  *
+  * -
 * El conductor quiere seleccionar los pasajeros que trasladará con base a la información que tiene registrada.
-  *
+  * -
 * El sistema quiere calcular la mejor ruta para pasar por los estudiantes para llegar al recinto académico lo más pronto posible.
   *
 
