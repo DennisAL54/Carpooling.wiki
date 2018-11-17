@@ -1,5 +1,5 @@
 * Los estudiantes que cuentan con vehículo para trasladarse desean indicar si tienen espacios disponibles.
-  *
+   *
 * Los alumnos que requieren transporte quieren registrar su requerimiento.
   *
 * La aplicación quiere determinar cuales estudiantes estarán en la ruta para que el estudiante-conductor los pueda recoger.
