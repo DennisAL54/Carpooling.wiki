@@ -1,1 +1,16 @@
--
+<u>Primera Iteración</u>
+
+Duración aproximada: 2 semanas
+
+Para la primera iteración se iniciará a implementar las primeras clases, como la de los estudiantes, tanto para el conductor como el pasajero. Ambos podrán registrarse para utilizar sus respectivas aplicaciones. Los estudiantes, que son pasajeros, podrán activar la opcion de carpooling para que algún conductor pase por ellos luego de haber escogido un punto en el mapa para indicar donde viven. Los estudiantes, que son choferes, podrán indicar la cantidad de espacios disponibles que lleva para tener la oportunidad de escoger su modalidad de viaje, para deberán escoger donde viven en el mapa. Sabrán la ruta que deben utilizar para llegar a la universidad  para así ajustar su viaje si es necesario. También será posible saber su posición con respecto a su destino. El servidor se iniciará a implementar para que sea el responsable de toda la lógica dentro del sistema, este permitirá que los estudiantes utilicen las aplicaciones.
+
+
+<u>Segunda Iteración</u>
+
+Duración aproximada: 1 semana
+
+
+
+<u>Tercera Iteración</u>
+
+Duración aproximada: 1 semana
