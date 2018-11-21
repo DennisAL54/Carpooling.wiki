@@ -9,7 +9,7 @@ Para la primera iteración se iniciará a implementar las primeras clases, como 
 
 Duración aproximada: 1 semana
 
-
+Durante esta segunda iteración los estudiantes podrán conocer el tiempo de espera y el desplazamiento del chofer en tiempo real durante el mapa. También podrán calificar al chofer y saber su calificación promedio. Los choferes podrán registrarse con su perfil de LinkedIn y se implementará la opción de agregar amigos por medio de la lectura del código de barras del carnet. Se incluirán las opciones de diferentes modalidades de viajes, como el "viaje sin desvíos" o "viaje de amigos", que modificarán como se implementa la ruta y los pasajeros por recoger del chofer. El servidor creará un mapa para que sea utilizado en las aplicaciones y será optimizado para que calcule la ruta más corta para los diferentes modos de viaje.
 
 <u>Tercera Iteración</u>
 
