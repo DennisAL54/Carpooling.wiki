@@ -86,17 +86,17 @@
 
 
 * CarpoolingServer quiere encargarse de gestionar la red de CarpoolingTEC para ser el responsable de toda la lógica dentro del sistema.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Alto
 * CarpoolingServer quiere crear un mapa para que se utilice en las aplicaciones de DriverApp y StudentApp.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Alto
 * CarpoolingServer quiere permitir el ingreso de estudiantes y choferes para que puedan utilizar DriverApp y StudentApp.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Medio
 * CarpoolingServer quiere calcular la ruta más corta para optimizar ambos modos de viaje.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Medio
 * CarpoolingServer quiere mostrar los 5 estudiantes-choferes con más viajes realizados.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Bajo
+  * Frecuencia de Uso: Bajo
