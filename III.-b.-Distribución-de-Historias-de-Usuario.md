@@ -1,43 +1,48 @@
 * Los estudiantes que cuentan con vehículo para trasladarse desean indicar si tienen espacios disponibles.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Bajo
 * Los alumnos que requieren transporte quieren registrar su requerimiento.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Bajo
 * La aplicación quiere determinar cuales estudiantes estarán en la ruta para que el estudiante-conductor los pueda recoger.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Medio
 * El conductor quiere seleccionar los pasajeros que trasladará con base a la información que tiene registrada.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Bajo
 * El sistema quiere calcular la mejor ruta para pasar por los estudiantes para llegar al recinto académico lo más pronto posible.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Bajo
+  * Frecuencia de Uso: Bajo
+
+
 * Los estudiantes quieren utilizar la aplicación StudentApp para activar la opción de carpooling y que algún estudiante con vehículo pase por ellos.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Medio
 * Los estudiantes se quieren registrar en el sistema con el perfil de Facebook.
-
+  * Criticalidad (Valor): Bajo
+  * Frecuencia de Uso: Bajo
 * Los estudiantes quieren registrar su número de carnet con un lector de código de barras del carnet para que no se ingrese de forma manual.
-
+  * Criticalidad (Valor): Bajo
+  * Frecuencia de Uso: Bajo
 * Los estudiantes quieren seleccionar alguno de los puntos existentes en el mapa para indicar donde viven.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Bajo
 * Los estudiantes quieren habilitar la opción de servicio de carpooling para solicitar que otro estudiante (amigo o cualquiera) pase por ellos.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
-* La aplicación quiere mostrar el tiempo de espera restante y el desplazamiento en tiempo real del chofer en el mapa para estar atento al viaje.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
-* La aplicación quiere habilitar la opción de calificar al chofer con una puntuación de 1 a 5 para conocer la satisfacción del usuario con este.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
-* El estudiante quiere visualizar la calificación promedio que ha recibido de los choferes con los que ha realizado viajes para mejorarla.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Alto
+  * Frecuencia de Uso: Medio
+* Los estudiantes quieren conocer el tiempo de espera restante y el desplazamiento en tiempo real del chofer en el mapa para estar atento al viaje.
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Alto
+* Los estudiantes quieren tener la opción de calificar al chofer con una puntuación de 1 a 5 para hacerles saber su satisfacción con este.
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Bajo
+* Los estudiantes quieren visualizar la calificación promedio que han recibido de los choferes con los que han realizado viajes para mejorarla.
+  * Criticalidad (Valor): Medio
+  * Frecuencia de Uso: Bajo
 * El estudiante quiere ser notificado cuando ha sido agregado como amigo para conocer cual chofer ha sido y visualizar su lista de amigos choferes y la puntuación promedio de cada uno.
-  * Criticalidad (Valor):
-  * Frecuencia de Uso:
+  * Criticalidad (Valor): Bajo
+  * Frecuencia de Uso: Bajo
+
 
 * Los estudiantes-choferes quieren utilizar la aplicación DriverApp para obtener la ruta que deben utilizar para trasladarse al recinto de la sede central y para ajustar su viaje para llevar otros estudiantes.
   * Criticalidad (Valor):
@@ -78,6 +83,7 @@
 * El estudiante-chofer quiere visualizar la lista de sus amigos estudiantes para conocer la puntuación promedio de cada uno.
   * Criticalidad (Valor):
   * Frecuencia de Uso:
+
 
 * CarpoolingServer quiere encargarse de gestionar la red de CarpoolingTEC para ser el responsable de toda la lógica dentro del sistema.
   * Criticalidad (Valor):
