@@ -14,3 +14,5 @@ Durante esta segunda iteración los estudiantes podrán conocer el tiempo de esp
 <u>Tercera Iteración</u>
 
 Duración aproximada: 1 semana
+
+Finalmente, en la última iteración, los estudiantes tendrán facilidades para registrarse ya que podrán hacerlo por medio de su perfil de Facebook y podrán registrar su número de carnet con un lector de código de barras. Estos podrán ser agregados como amigos y serán notificados de ello, también podrán observar su lista de amigos y sus respectivas puntuaciones. Los choferes también podrán agregar su numero de carnet por medio de un lector de codigo de barras y podrán conocer su lista de amigos. Además, podrán calificar a los estudiantes que llevan y conocerán su propia calificación. Será podible que conozcan el tiempo estimado de llegada a la universidad. El servidor hará que se muestren los 5 estudiantes con más viajes realizados.
