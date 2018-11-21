@@ -1,13 +1,16 @@
 * Los estudiantes que cuentan con vehículo para trasladarse desean indicar si tienen espacios disponibles.
-  * -
+  * Se creará una clase estudiante que será extendida por una clase chofer.
+  * Para iniciar un viaje este debe indicar sus espacios disponibles primero.
 * Los alumnos que requieren transporte quieren registrar su requerimiento.
-  * -
+  * Los pasajeros deben iniciar activando la opción de carpooling.
+  * Son agregados a futuros puntos donde los choferes pasarán.
 * La aplicación quiere determinar cuales estudiantes estarán en la ruta para que el estudiante-conductor los pueda recoger.
-  * -
+  * Se recorrerá el grafo con los puntos donde habrán estudiantes que han activado la opción de carpooling.
 * El conductor quiere seleccionar los pasajeros que trasladará con base a la información que tiene registrada.
-  * -
+  * Se generarán dos tipos de viaje cuando el chofer inicie la aplicación.
+  * Dependiendo de esto se calculará la ruta más adecuada para llegar al recinto.
 * El sistema quiere calcular la mejor ruta para pasar por los estudiantes para llegar al recinto académico lo más pronto posible.
-  *
+  * Por medio del algoritmo dijkstra se calculará en el grafo la ruta más corta para luego llegar al recinto.
 
 * Los estudiantes quieren utilizar la aplicación StudentApp para activar la opción de carpooling y que algún estudiante con vehículo pase por ellos.
   *
