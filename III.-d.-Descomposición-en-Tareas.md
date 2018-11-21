@@ -13,23 +13,29 @@
   * Por medio del algoritmo dijkstra se calculará en el grafo la ruta más corta para luego llegar al recinto.
 
 * Los estudiantes quieren utilizar la aplicación StudentApp para activar la opción de carpooling y que algún estudiante con vehículo pase por ellos.
-  *
+  * Se creará la interfaz de StudentApp para el uso del estudiante pasajero.
 * Los estudiantes se quieren registrar en el sistema con el perfil de Facebook.
-  *
+  * Al inicio se implementrá el uso del perfil personal de Facebook para tomar los datos del estudiante.
 * Los estudiantes quieren registrar su número de carnet con un lector de código de barras del carnet para que no se ingrese de forma manual.
-  *
+  * Se implementará el uso de un lector de codigo de baras para leer el carnet.
+  * Se tomará el numero de carnet para guardarlo con su información personal.
 * Los estudiantes quieren seleccionar alguno de los puntos existentes en el mapa para indicar donde viven.
-  *
+  * Se crearán una cantidad previamente definida de puntos que podrán ser escogidos.
+  * Al registrarse habrá una opción para seleccionar uno de estos, sin repetir.
 * Los estudiantes quieren habilitar la opción de servicio de carpooling para solicitar que otro estudiante (amigo o cualquiera) pase por ellos.
-  *
+  * Habrá un boton siempre que se inicie la aplicación para que su ubicación se haga visible para ser tomado en cuenta.
 * La aplicación quiere mostrar el tiempo de espera restante y el desplazamiento en tiempo real del chofer en el mapa para estar atento al viaje.
-  *
+  * Se generará un tiempo definido que se tomará en cuenta por el desplazamiento que dará el chofer.
 * La aplicación quiere habilitar la opción de calificar al chofer con una puntuación de 1 a 5 para conocer la satisfacción del usuario con este.
-  *
+  * Al finalizar el viaje, saldrá una opción para poner una calificación al chofer.
+  * Esta será guardada y se generará un nuevo promedio con las calificaciones anteriores recibidas.
 * El estudiante quiere visualizar la calificación promedio que ha recibido de los choferes con los que ha realizado viajes para mejorarla.
-  *
+  * Habrá un boton que mostrará la calificación del estudiante.
 * El estudiante quiere ser notificado cuando ha sido agregado como amigo para conocer cual chofer ha sido y visualizar su lista de amigos choferes y la puntuación promedio de cada uno.
-  *
+  * Se generará una notificación cuando se es agregado como amigo.
+  * Se mostrará el nombre del chofer y su puntución.
+  * Será guardado en su lista de amigos.
+  * En la lista se podrán ver los nombres y sus puntuaciones correspondientes.
 
 * Los estudiantes-choferes quieren utilizar la aplicación DriverApp para obtener la ruta que deben utilizar para trasladarse al recinto de la sede central y para ajustar su viaje para llevar otros estudiantes.
   *
