@@ -2,6 +2,6 @@ Una universidad tecnológica se enfrenta al problema de disponibilidad de espaci
 Esta aplicación está compuesta por tres partes principales:
 - Student App: Aplicación para los estudiantes que no tienen vehículo.
 - Driver App: Aplicación para los estudiantes que poseen vehículo.
-- CarpoolinServer: Encargado de gestionar toda la lógica del sistema.
+- Carpooling Server: Encargado de gestionar toda la lógica del sistema.
 
 Para comunicar todas las partes, se utilizan tanto archivos XML como JSON. De manera más específica, la información que se envía y se lee mediante el servidor se da en archivos JSON. Por otra parte, toda la información es almacenada en archivos XML.
