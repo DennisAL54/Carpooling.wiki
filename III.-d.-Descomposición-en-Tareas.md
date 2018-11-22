@@ -52,29 +52,35 @@
   * Será guardado en su lista de amigos.
   * El otro, será notificado.
 * El estudiante-chofer quiere conocer la ruta que debe seguir y el desplazamiento de su vehículo en el mapa en tiempo real para saber su posición con respecto a la sede central.
-  *
+  * Se calculará la ruta por medio del grafo.
+  * El algoritmo dijkstra mostrará el camino más rápido a la sede.
 * El estudiante-chofer, al iniciar el viaje, quiere indicar la cantidad de espacios disponibles que lleva para escoger su modalidad de viaje.
-  *
+  * Al inicio de la aplicación, cada vez que se iniciará un viaje, habrá un espacio para indicar la cantidad de espacios.
+  * La ruta se basará en estos espacios para obtener a sus pasajeros.
 * El estudiante-chofer quiere escoger la modalidad “Viaje sin desvíos” para que el sistema le busque una ruta de viaje donde pueda pasar recogiendo estudiantes sin alterar la ruta previamente establecida.
-  *
+  * Se creará la opción para escoger esta modalidad al inicio de la aplicación, antes de iniciar el viaje.
+  * Se modificará el algoritmo para que busque el tipo de ruta deseada.
 * El estudiante-chofer quiere escoger la modalidad “Viaje de amigos” para seleccionar los amigos que desea pasar recogiendo mientras el sistema calcula la ruta más corta.
-  *
+  * Se creará la opción para escoger esta modalidad al inicio de la aplicación, antes de iniciar el viaje.
 * El estudiante-chofer quiere conocer el tiempo estimado para llegar al recinto de la universidad.
-  *
+  * Con los tiempos ya establecidos, se sumará la distancia por recorrer para mostrar el timepo total.
 * El estudiante-chofer quiere calificar, al final de cada viaje, a los estudiantes con los que compartió el viaje para que ellos conozcan su calificación.
-  *
+  * Aparecerá al final del viajes una lista con los pasajeros y un espacio para ponerles una calificaión a cada uno.
 * El estudiante-chofer quiere visualizar su calificación promedio para conocer como lo han calificado los estudiantes con los que ha compartido viajes.
-  *
+  * Habrá un boton para conocer su calificación.
 * El estudiante-chofer quiere visualizar la lista de sus amigos estudiantes para conocer la puntuación promedio de cada uno.
-  *
+  * Habrá un botón para que sea mostrada la lista de nombres de sus amigos y su respectiva calificación.
 
 * CarpoolingServer quiere encargarse de gestionar la red de CarpoolingTEC para ser el responsable de toda la lógica dentro del sistema.
-  *
+  * Toda la logica será manejada por el servidor.
+  * En la interfaz se interactura con este por medio de archivos JSON.
+  * Toda la información que se necesite guardar será por medio de archivos XML.
 * CarpoolingServer quiere crear un mapa para que se utilice en las aplicaciones de DriverApp y StudentApp.
-  *
+  * Se crearán una serie de puntos predefinidos que serán donde los estudiantes podrán escoger su localidad.
+  * Será implementado como un grafo.
 * CarpoolingServer quiere permitir el ingreso de estudiantes y choferes para que puedan utilizar DriverApp y StudentApp.
-  *
+  * Por medio de la interfaz de l aaplicación los estudiantes interacturan con los métodos del servidor.
 * CarpoolingServer quiere calcular la ruta más corta para optimizar ambos modos de viaje.
-  *
+  * Algoritmos recorrerán el grafo para determinar las rutas.
 * CarpoolingServer quiere mostrar los 5 estudiantes-choferes con más viajes realizados.
-  *
+  * De la lista de estudiantes registrados, se compararán la cantidad de viajes de todos y se mostrará, por medio de un boton, estos 5 choferes.
