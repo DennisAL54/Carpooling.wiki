@@ -38,15 +38,19 @@
   * En la lista se podrán ver los nombres y sus puntuaciones correspondientes.
 
 * Los estudiantes-choferes quieren utilizar la aplicación DriverApp para obtener la ruta que deben utilizar para trasladarse al recinto de la sede central y para ajustar su viaje para llevar otros estudiantes.
-  *
+  * Se creará la clase chofer que extenderá estudiante.
+  * Al iniciar esta se calculará la ruta.
 * Los estudiantes-choferes quieren registrarse con el perfil de LinkedIn para registrarse en el sistema.
-  *
+  * Se implementará el uso del perfil de LinkedIn del chofer para su registro y así tomar sus datos.
 * Los estudiantes-choferes quieren registrar su número de carnet con un lector de código de barras del carnet para que no se ingrese de forma manual.
-  *
+  * Con el lector de codigo de barras ya implementado, se utilizará para leer el carnet del chofer.
+  * Se tomará su carnet y se guardará en su registro.
 * Los estudiantes-choferes quieren seleccionar alguno de los puntos existentes en el mapa para indicar donde viven.
-  *
+  * Al igual que el pasajero, con los puntos previamente definidos, el chofer, al registrarse, deberá escoger un putno como su ubicación.
 * Los estudiantes-choferes quieren poder agregar amigos utilizando la funcionalidad de leer el código de barras del carnet para poder pasar por ellos cuando se haga un viaje hacia el recinto de la universidad.
-  *
+  * Con el lector de codigo de barras, habrá una opción para agregar amigos con su carnet al ser leido por este.
+  * Será guardado en su lista de amigos.
+  * El otro, será notificado.
 * El estudiante-chofer quiere conocer la ruta que debe seguir y el desplazamiento de su vehículo en el mapa en tiempo real para saber su posición con respecto a la sede central.
   *
 * El estudiante-chofer, al iniciar el viaje, quiere indicar la cantidad de espacios disponibles que lleva para escoger su modalidad de viaje.
