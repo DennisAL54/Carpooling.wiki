@@ -4,4 +4,4 @@
 
 - Otro problema importante fue integrar el grafo al proyecto, ya que una vez hecha la lógica se intentó introducir este a la aplicación, definiendo cada punto del mapa.
 
--Además, realizar el login con facebook fue un reto bastante grande y con el que se tuvo problemas debido a que nunca se había trabajado con este tipo de logins 
+- Además, realizar el login con facebook fue un reto bastante grande y con el que se tuvo problemas debido a que nunca se había trabajado con este tipo de logins 
