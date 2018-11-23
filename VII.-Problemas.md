@@ -1,1 +1,2 @@
--
+- Uno de los principales problemas presentados durante el desarrollo del server fue que, al estar en diferentes IDEs, se debió buscar una forma de comunicar la app con el servidor de manera viable.
+- Otro problema (el cual produjo el problema anterior) fue la inexistencia de soporte Tomcat para la plataforma Android Studio. Esto provocó la necesidad de desarrollar el servidor en otro IDE, lo que dificulta su comunicación.
