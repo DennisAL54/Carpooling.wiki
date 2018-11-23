@@ -1,1 +1,3 @@
--Algoritmo Dijkstra
+- Algoritmo Dijkstra
+
+Este algoritmo aplicado a grafos está basado en calcular la distancia más corta que hay de un nodo a otro del grafo.Para esto se visitan todos los caminos posibles y se comparan entre ellos.  Al estar este implementado como un mapa de lugares, y ser cada uno de esos lugares un nodo; entonces el algoritmo es utilizado para calcular la ruta más conveniente para el conductor, la cual será la de menor distancia y menor tiempo.
